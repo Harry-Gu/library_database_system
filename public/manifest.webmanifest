@@ -1,0 +1,15 @@
+{
+  "name": "图书馆座位预约系统",
+  "short_name": "图书馆座位预约系统",
+  "description": "多楼层图书馆空座查询、3D 选座、导航与预约系统",
+  "lang": "zh-CN",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#fdfaf6",
+  "theme_color": "#262626",
+  "icons": [
+    { "src": "/icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable" },
+    { "src": "/icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}
